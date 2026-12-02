@@ -1,9 +1,128 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+  background-color: #f4f7f2;
+  color: #222;
+  margin: 0;
+  padding: 2rem 1rem;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  color: #2d5a27;
+}
+
+button {
+  background-color: #2d5a27;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.1s ease;
+}
+
+button:hover {
+  background-color: #3d7a35;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+/* Scoreboard Bar */
+.scoreboard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  background: white;
+  padding: 0.75rem 1.25rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.scoreboard p {
+  margin: 0;
+}
+
+/* Game Grid */
+.holes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 1rem;
+  list-style: none;
+  padding: 1.25rem;
+  margin: 0 auto;
+  background-color: #8bc34a;
+  border-radius: 16px;
+  box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.15);
+}
+
+.hole {
+  width: 120px;
+  height: 120px;
+  background: url("/hole.png") no-repeat center/contain;
+  user-select: none;
+}
+
+.mole {
+  background-image: url("/mole.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  cursor: pointer;
+  transition: transform 0.08s ease;
+}
+
+.mole:active {
+  transform: scale(0.92);
+}
+/* // Before getting input */
+/* .holes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 120px);
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+}
+
+.hole {
+  width: 120px;
+  height: 120px;
+  background: url("./hole.png") no-repeat center/contain;
+}
+
+.mole {
+  background-image: url("./mole.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  cursor: pointer;
+} */
+
+/* Don't want to lose what was provided:
 .hole {
   background: url("/hole.png") no-repeat center/contain;
 }
 
 .mole {
   background-image: url("/mole.png");
-}
-
+} */
